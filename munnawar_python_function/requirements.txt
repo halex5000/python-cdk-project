@@ -1,4 +1,4 @@
 launchdarkly-server-sdk >= 7.5.0
-python-dotenv==0.20.0
+python-dotenv==1.2.2
 # datadog_lambda==4.62.0
 
